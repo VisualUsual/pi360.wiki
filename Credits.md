@@ -1,0 +1,1 @@
+GliGli, Tiros, cOz, Razkar, tuxuser, cjak, Redline99, SeventhSon, and tmbinc - Producing the lovely [Reset Glitch Hack](https://github.com/VisualUsual/pi360/wiki/rgh-technical-information)
