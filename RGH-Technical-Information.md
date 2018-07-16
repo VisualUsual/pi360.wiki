@@ -105,9 +105,18 @@ We need it to be aware of the current POST code, our first implementations used 
 We tried not to include any MS copyrighted code in the released hack tools.
 The purpose of this hack is to run Xell and other free software, I (GliGli) did NOT do it to promote piracy or anything related, I just want to be able to do whatever I want with the hardware I bought, including running my own native code on it.
 
+
+
 ## Credits
 
     GliGli, Tiros: Reverse engineering and hack development.
     cOz: Reverse engineering, beta testing.
     Razkar, tuxuser: beta testing.
     cjak, Redline99, SeventhSon, tmbinc, anyone I forgot... : Prior reverse engineering and/or hacking work on the 360.
+
+## Other sources to add
+http://www.xboxhacker.org/index.php?topic=16949.0
+http://www.logic-sunrise.com/news-341321-the-reset-glitch-hack-a-new-exploit-on-xbox-360-en.html
+http://www.eurasia.nu/wiki/index.php/Xbox_360_Reset_Glitch_Hack
+http://www.eurasia.nu/modules.php?name=News&file=article&sid=2948
+https://team-xecuter.com/forums/threads/84600-How-does-RGH-work
